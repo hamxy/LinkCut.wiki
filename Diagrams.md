@@ -18,6 +18,8 @@ The diagram includes the following key components:
 - **GoogleSafeBrowsingService**: A third-party service used for checking the safety of URLs.
 - **ShortUrlResponse**: Represents the response returned when a shortened URL is requested.
 - **OriginalUrlResponse**: Represents the response returned when the original URL is requested.
+- **OriginalUrlRequest**: Represents the request body for submitting a URL to be shortened.
+- **ShortUrlRequest**: Represents the request body for submitting a custom shortened URL.
 
 ## Diagram Description
 
